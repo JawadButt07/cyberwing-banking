@@ -35,7 +35,7 @@ spec:
           value: "production"
          
         - name: CLIENT_URL
-         value: "http://frontend"
+          value: "http://frontend"
 
         - name: DB_HOST
           value: "postgres"
